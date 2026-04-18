@@ -1,6 +1,6 @@
 # usernames
 
-> this document may change over time. last updated: april 17, 2026
+> this document may change over time. last updated: april 18, 2026
 
 
 usernames are an essential part of any messenger.
@@ -72,9 +72,7 @@ some usernames are reserved for internal or administrative use and cannot be reg
 - `@gpt`
 - `@rkn`, `@roskomnadzor`
 
-the following usernames are also reserved and unavailable for registration. this list is not exhaustive and is maintained internally:
-
-`@sava`, `@meow`, `@nova`, `@ksyu`, `@evtn`, `@vita`, `@tail`, `@star`, `@alex`, `@alice`, `@cat`, `@1536`, `@hi`, `@evq`, `@evaq`, `@eva`, `@cute`, `@lina`, `@meme`, `@tgx`, `@seal`, `@5926`, `@shib`, `@yuri`, `@vion`
+also users can reserve the regular (5+ chars) username through [telegram bot](https://t.me/jppgram_reservations_bot)
 
 ## special usernames
 
